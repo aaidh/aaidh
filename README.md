@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://aaidh.github.io/deadline-wallpaper/"><strong>Try my latest project ↗</strong></a>
+  <a href="https://gembridge-international.vercel.app/"><strong>A new idea taking shape ↗</strong></a>
   &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/aaidh">LinkedIn</a>
   &nbsp; · &nbsp;
@@ -15,6 +15,10 @@
 I build web apps around everyday needs - from keeping deadlines in sight to organising bills and turning QR codes into useful passes. I enjoy working on the details that make a tool clear, approachable, and easy to use.
 
 My projects span lightweight browser tools and applications built with Next.js and TypeScript. I learn by building, testing, and improving what I ship.
+
+### A current exploration
+
+Exploring how thoughtful technology could bring independent gemstone merchants and curious buyers around the world closer together.
 
 ### Selected work
 
