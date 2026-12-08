@@ -1,92 +1,88 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Aaidh Ahamed — Practical ideas. Thoughtful interfaces. Web apps built to be used." width="100%" />
+  <img src="assets/profile-banner.svg" alt="Aaidh Ahamed, Web & Software Developer" width="100%" />
+</p>
+
+<h1 align="center">Aaidh Ahamed</h1>
+<h3 align="center">Web & Software Developer</h3>
+
+<p align="center">
+  Building clean, reliable and user-friendly applications.
 </p>
 
 <p align="center">
-  <a href="https://gembridge-international.vercel.app/"><strong>A new idea taking shape ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/aaidh">LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/aaidh?tab=repositories">All repositories</a>
+  <a href="https://www.linkedin.com/in/aaidh"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/aaidh?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View_all-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+  <a href="https://gembridge-international.vercel.app/"><img src="https://img.shields.io/badge/Live_Project-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live project" /></a>
 </p>
-
-### Hi, I’m Aaidh
-
-I build web apps around everyday needs - from keeping deadlines in sight to organising bills and turning QR codes into useful passes. I enjoy working on the details that make a tool clear, approachable, and easy to use.
-
-My projects span lightweight browser tools and applications built with Next.js and TypeScript. I learn by building, testing, and improving what I ship.
-
-### A current exploration
-
-Exploring how thoughtful technology could bring independent gemstone merchants and curious buyers around the world closer together.
-
-### Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### [Deadline Wallpaper](https://github.com/aaidh/deadline-wallpaper)
-
-Turn upcoming deadlines into a personalised phone wallpaper. Live canvas previews, five colour themes, iPhone presets, and high-resolution PNG exports.
-
-`JavaScript` `Canvas` `CSS`
-
-[Open app ↗](https://aaidh.github.io/deadline-wallpaper/)
-
-</td>
-<td width="50%" valign="top">
-
-#### [PocketPass](https://github.com/aaidh/pocketpass)
-
-Read a QR image locally, customise a pass, and download a QR PNG. Includes an optional Apple Wallet signing server that requires separate configuration.
-
-`JavaScript` `Vite` `Node.js`
-
-[Explore the project ↗](https://github.com/aaidh/pocketpass)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [BillBuddy](https://github.com/aaidh/Bill-Buddy)
-
-A mobile-first bill organiser with multiple currencies, due-date views, search, and browser-based storage.
-
-`JavaScript` `HTML` `CSS`
-
-[Explore the project ↗](https://github.com/aaidh/Bill-Buddy)
-
-</td>
-<td width="50%" valign="top">
-
-#### [DT Marketplace](https://github.com/aaidh/DT-Marketplace)
-
-A local classifieds project for Dharga Town and surrounding communities, with listings, categories, and moderation workflows.
-
-`Next.js` `TypeScript` `Prisma`
-
-[Explore the project ↗](https://github.com/aaidh/DT-Marketplace)
-
-</td>
-</tr>
-</table>
-
-**Also exploring:** [PillPulse](https://github.com/aaidh/pill-pulse), a medication tracking interface, and [Alan Gems](https://github.com/aaidh/Alan-Gems), a gemstone storefront project.
-
-### Tools I work with
-
-**Frontend** &nbsp; JavaScript · TypeScript · HTML · CSS · Tailwind CSS · Next.js  
-**Application tools** &nbsp; Node.js · Prisma · PostgreSQL · Firebase  
-**Workflow** &nbsp; Git · GitHub · GitHub Pages
-
-### What I care about
-
-- **Useful by design:** start with a real task and make it easier.
-- **Clear interfaces:** readable layouts, responsive screens, and straightforward controls.
-- **Honest documentation:** explain how a project works, what is ready, and what still needs configuration.
 
 ---
 
-<p align="center"><sub>Small tools. Real problems. Always improving.</sub></p>
+## 👋 About Me
+
+I'm a developer who enjoys turning everyday problems into simple, well-built software. My work covers lightweight browser tools as well as full-stack applications built with **Next.js** and **TypeScript**.
+
+I learn by building, testing and improving what I ship, with a focus on clean code, clear interfaces and practical results.
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Frameworks & Libraries**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+**Tools & Workflow**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [**Deadline Wallpaper**](https://github.com/aaidh/deadline-wallpaper) · [Live](https://aaidh.github.io/deadline-wallpaper/) | Turns upcoming deadlines into a custom phone wallpaper with live canvas preview, colour themes and high-resolution PNG export. | `JavaScript` `Canvas` `CSS` |
+| [**PocketPass**](https://github.com/aaidh/pocketpass) | Reads a QR image locally, lets you customise a pass and download it as a PNG. Includes an optional Apple Wallet signing server. | `JavaScript` `Vite` `Node.js` |
+| [**BillBuddy**](https://github.com/aaidh/Bill-Buddy) | Mobile-first bill organiser with multi-currency support, due-date views, search and browser storage. | `JavaScript` `HTML` `CSS` |
+| [**DT Marketplace**](https://github.com/aaidh/DT-Marketplace) | Local classifieds platform with listings, categories and moderation workflows. | `Next.js` `TypeScript` `Prisma` |
+
+**Also in progress:** [PillPulse](https://github.com/aaidh/pill-pulse) (medication tracking interface) · [Alan Gems](https://github.com/aaidh/Alan-Gems) (storefront project)
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aaidh&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaidh&layout=compact&hide_border=true" alt="Top languages" />
+</p>
+
+## 🎯 What I Value
+
+- **User-focused design:** start with a real problem and make it easier to solve.
+- **Clean, maintainable code:** readable, well-structured and easy to extend.
+- **Responsive interfaces:** layouts that work across devices.
+- **Clear documentation:** explain what a project does, what's ready and what needs setup.
+
+## 🤝 Let's Connect
+
+I'm open to internships, collaborations and conversations about web development and software engineering.
+
+📫 [LinkedIn](https://www.linkedin.com/in/aaidh) · 💻 [GitHub](https://github.com/aaidh)
+
+---
+
+<p align="center"><sub>Learning, building and improving every day.</sub></p>
