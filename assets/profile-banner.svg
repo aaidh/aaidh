@@ -1,28 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-label="Aaidh Ahamed — Full-stack web developer in Sri Lanka">
-<defs>
-  <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#091828"/><stop offset="1" stop-color="#103944"/></linearGradient>
-  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 36V0H36" stroke="#95ffea" stroke-opacity=".12" fill="none"/></pattern>
-</defs>
-<rect width="1200" height="276" rx="20" fill="url(#bg)"/>
-<rect x="684" width="504" height="276" fill="url(#grid)"/>
-<g fill="none" stroke="#7befda" stroke-opacity=".28">
-<circle cx="936" cy="138" r="123"/><circle cx="936" cy="138" r="164" stroke-dasharray="4 8"/>
-<path d="M936 0V276M722 138H1150"/>
-</g>
-<g stroke="#c0fff2" stroke-width="1.6" stroke-linejoin="round">
-<path fill="#139d99" d="M802 110L865 46H1007L1070 110L936 234Z"/>
-<path fill="#88f5d8" d="M802 110L865 46L883 110Z"/>
-<path fill="#41d9c1" d="M865 46H1007L990 110H883Z"/>
-<path fill="#bcffe7" d="M883 110L936 46L990 110Z"/>
-<path fill="#30b7b3" d="M990 110L1007 46L1070 110Z"/>
-<path fill="#116276" d="M802 110H883L936 234Z"/>
-<path fill="#07384d" d="M990 110H1070L936 234Z"/>
-<path fill="#178a98" d="M936 110H990L936 234Z"/>
-</g>
-<path fill="#fbdb96" d="M1066 24L1070 45L1091 49L1070 53L1066 74L1062 53L1041 49L1062 45Z"/>
-<g font-family="Arial,Helvetica,sans-serif">
-<text x="58" y="65" fill="#82eed4" font-size="22" font-weight="bold" letter-spacing="4">SRI LANKA</text>
-<text x="54" y="154" fill="#f6fbff" font-size="84" font-weight="bold" letter-spacing="-3">Aaidh Ahamed<tspan fill="#fbdb96">.</tspan></text>
-<text x="58" y="219" fill="#c3dfe8" font-size="36">Full-stack web developer</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Aaidh Ahamed: Practical ideas. Thoughtful interfaces. Web apps built to be used.">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10231f"/><stop offset="1" stop-color="#182d27"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d6e6ca" stroke-opacity=".045"/></pattern></defs>
+<rect width="1200" height="380" rx="20" fill="url(#bg)"/><rect width="1200" height="380" rx="20" fill="url(#grid)"/>
+<g fill="none" stroke="#c3dd9e" opacity=".14"><circle cx="1100" cy="80" r="170"/><circle cx="1100" cy="80" r="230"/><circle cx="1100" cy="80" r="290"/></g>
+<rect x="59" y="57" width="5" height="23" rx="2" fill="#c3dd9e"/>
+<text x="80" y="74" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3" fill="#c3dd9e">BUILDING WITH INTENTION</text>
+<text x="58" y="159" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2" fill="#f4f6ec">Aaidh Ahamed<tspan fill="#c3dd9e">.</tspan></text>
+<text x="60" y="212" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#d5dfcc">Practical ideas. Thoughtful interfaces.</text>
+<text x="60" y="250" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#d5dfcc">Web apps built to be used.</text>
+<path d="M60 291H1140" stroke="#d6e6ca" stroke-opacity=".15"/>
+<text x="60" y="333" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="1" fill="#9fb29b">JAVASCRIPT / TYPESCRIPT / EVERYDAY TOOLS</text>
+<text x="1140" y="333" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#c3dd9e">github.com/aaidh</text>
 </svg>
