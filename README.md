@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Aaidh Ahamed — Practical ideas. Thoughtful interfaces. Web apps built to be used." width="100%" />
+  <img src="https://raw.githubusercontent.com/aaidh/aaidh/a1c740f4bd351ddfff32e6523e34a7bad9bc81bd/assets/profile-banner.svg" alt="Aaidh Ahamed — Practical ideas. Thoughtful interfaces. Web apps built to be used." width="100%" />
 </p>
 
 <p align="center">
